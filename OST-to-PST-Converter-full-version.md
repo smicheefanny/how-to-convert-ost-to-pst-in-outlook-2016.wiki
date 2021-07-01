@@ -1,0 +1,3 @@
+ Opt OST Converter can show preview of a recovered mailbox along with email, task, draft, notes, attachment, contact, and inbox, calendar (To, Cc, From, Date, Time, Subject, Object and Bcc). ost to pst converter full version  application permits users to conversion the OST file in different formats- office 365, PST, Live Exchange server, Gmail, OLM, NSF, EMLX vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, and etc.. . free unlimited ost to pst converter  tool backing MS Outlook version 2019, 2016, 2013, 2010 and all the below version. Trail version of the converter is available to convert 30 emails for free.
+
+https://www.kdetools.com/ost/
