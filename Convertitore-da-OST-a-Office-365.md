@@ -1,0 +1,3 @@
+Per convertire OST in account Office 365, è possibile utilizzare uno strumento di terze parti denominato Outlook OST to Office 365 Converter che funziona senza problemi per caricare facilmente e-mail, posta e così via nel nuovo formato di file Office 365. Questo strumento da OST a Office 365 supporta tutte le versioni di MS Outlook e Windows. Con l'aiuto di questo strumento di conversione da OST a Office 365, gli utenti possono anche riparare i dati OST danneggiati e importare OST in Office 365 e Live Exchange Server.........
+
+**[Convertitore da OST a Office 365](https://www.kdetools.com/ost/office365/)**
