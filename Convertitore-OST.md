@@ -1,0 +1,2 @@
+Utilizza rapidamente il nome dello strumento di terze parti funzionante di- Strumento di conversione da OST a PST per recuperare la casella di posta OST come e-mail, posta in arrivo, elemento inviato, bozza, elementi eliminati, allegato, calendario, note, attività (A, Cc, Ccn, Data, Da, Oggetto e Tempo). La sua app è la migliore qualità per la conversione del sistema operativo in file pst, con Office 365, server Live Exchange, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, e così via... ..
+**[Convertitore OST  ](https://www.kdetools.com/ost/fr/)**
