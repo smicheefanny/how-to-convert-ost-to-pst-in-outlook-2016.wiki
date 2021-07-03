@@ -1,0 +1,3 @@
+Essayez le logiciel de conversion OST en PST de la technologie KDETools pour une conversion fructueuse du fichier ost en quelques étapes faciles. Les utilisateurs peuvent récupérer le fichier OST Outlook endommagé et transférer les fichiers OST dans divers formats, notamment PST, vCard, vCal, Gmail, Office 365, serveur d'échange en direct, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM et etc. avec ce logiciel.....
+
+**[Télécharger convertisseur ost Logiciel](https://www.kdetools.com/ost/fr/)**
