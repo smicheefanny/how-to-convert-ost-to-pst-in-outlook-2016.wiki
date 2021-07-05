@@ -1,0 +1,3 @@
+To Export OST database to Outlook PST database file by using good solution of KDETools OST to PST converter software. Along with thereby this OST to PST export tool which has many multiple features to transfer OST to PST Outlook and also save PST, EML, EMLX, MBOX, Gmail, HTML, vCal, MSG, vCard, Office365 and Live Exchange Server, PDF, OLM, and etc........
+
+**[free unlimited ost to pst converter](https://www.kdetools.com/blog/free-method-to-convert-ost-to-pst.html)**
