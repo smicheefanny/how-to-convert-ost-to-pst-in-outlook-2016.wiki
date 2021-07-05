@@ -1,0 +1,3 @@
+Transférez instantanément des fichiers de données des formats Outlook endommagés OST vers PST en utilisant le nom de l'application de solution intelligente o KDETools ost to pst Converter outil en ligne pour convertir les formats Outlook OST vers PST Outlook et également les boîtes aux lettres OST se composent de plusieurs éléments tels que des e-mails, des pièces jointes, etc. Ce convertisseur ost en pst gratuit est le moyen le plus sûr d'exporter tous les e-mails OST au format PST pour la conversion et de conserver 100% de qualité des données. Son application fonctionne simplement pour convertir les fichiers OST en PST, vCard, vCal, Gmail, Office 365, etc.
+
+**[comment convertir ost en pst perspectives](https://www.kdetools.com/ost/fr/)**
