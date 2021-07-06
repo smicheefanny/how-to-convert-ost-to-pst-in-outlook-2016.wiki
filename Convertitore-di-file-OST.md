@@ -1,0 +1,3 @@
+Lo strumento di conversione da OST a PST è in grado al 100% di trasferire file OST selettivi e anche convertire più formati di file come PST, vCard, vCal, Gmail, Office 365, server di scambio live, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM e così via. Lo strumento di conversione di file OST consentirà di dividere un enorme file OST in numerosi piccoli file in base ai tuoi prerequisiti. I client possono anche recuperare i file OST di Outlook dimenticati, persi e così via e per tutte le informazioni cancellate in pochi secondi. Nella sua versione demo gratuita, puoi modificare oltre 30 messaggi da ogni singolo organizzatore liberato dal costo......
+
+**[Convertitore di file OST](https://www.kdetools.com/ost/)**
