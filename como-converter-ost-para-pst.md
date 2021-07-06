@@ -1,0 +1,3 @@
+Para acessar os arquivos OST no formato PST do Outlook e também dividir o arquivo PST grande após a conversão, você pode tentar este software Conversor OST para PST. Junto com a solução mestre da ferramenta de versão completa do conversor de ost para pst é uma solução simples, porém avançada, para conversão em massa de arquivos OST para o formato de arquivo PST do Outlook. O OST to PST Converter não precisa de nenhum programa externo para converter OST em PST, vCard, vCal, Gmail, Office 365, servidor de troca ao vivo, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM e etc. Sem dados problemas de perda são enfrentados com esta ferramenta para executar .......
+
+**[Conversor OST para PST ](https://www.kdetools.com/ost/pt/)**
