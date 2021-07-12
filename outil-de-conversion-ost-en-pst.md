@@ -18,4 +18,4 @@ Convertisseur OST en PST pour exporter des fichiers OST vers PST, Zimbra, Gmail,
 
 C'est ainsi que vous pouvez enregistrer les e-mails OST dans le fichier Outlook PST.
 
-https://www.kdetools.com/fr/ost/office365/
+https://www.kdetools.com/how-to/create-ost-to-pst-files.html
