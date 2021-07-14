@@ -1,0 +1,3 @@
+You can smoothly use KDETools OST to PST Converter software for converting data from damaged ost to pst outlook format as well as split large pst file into small parts. It is the comfortable works to transfer data files from damaged OST to new Outlook PST file. The converter free software to export data from damaged OST file to PST file, vCard, vCal, Gmail, Office 365, live exchange sever, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, and etc..........
+
+https://www.vartikasoftware.com/blog/OST-to-PST-Converter.html
