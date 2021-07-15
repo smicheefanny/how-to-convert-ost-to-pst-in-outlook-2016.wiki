@@ -1,0 +1,3 @@
+Exportez facilement le format de fichier OST vers PST en utilisant le logiciel KDETools OST to PST Converter qui possède des fonctionnalités 100% exploitables. Outil de conversion de fichiers OST pour la récupération de fichiers OST et convertit également des fichiers simples et multiples dans de nombreux formats tels que le format de fichier Outlook PST, vCard, vCal, Gmail, Office 365, serveur d'échange en direct, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, etc...
+
+https://www.kdetools.com/ost/fr/
