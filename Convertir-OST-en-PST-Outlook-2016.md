@@ -1,0 +1,4 @@
+Wow excellent moyen de convertir ost en pst gratuitement à partir du logiciel Vartika. Il s'agit de la solution unique pour convertir des fichiers sélectifs / choisis ost au format de fichier pst en quelques clics simples et faciles. Vous devez convertir ces fichiers OST en fichiers PST pour afficher les données dans les versions MS Office Outlook. Ce logiciel peut convertir ost en pst une variété de formats de fichiers, y compris PST, office 365, serveur Live Exchange, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX, etc.
+Convertir OST en PST
+
+https://www.vartikasoftware.com/fr/ost.html
