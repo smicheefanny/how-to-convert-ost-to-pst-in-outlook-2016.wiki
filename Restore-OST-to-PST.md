@@ -1,0 +1,2 @@
+**[Outlook OST to PST converter](https://www.vartikasoftware.com/blog/OST-to-PST-Converter.html)** tool effectively fixes Outlook OST files, with attachments and other embedded data items such as email, contacts, calendars, notes, tasks, etc. It is the Simply solve each negative issue of MS Outlook OST file and easily restore damaged/deleted data of MS Outlook OST to PST files . This OST converter software quikly works to export ost to PST, office 365, OLM, Gmail, Live Exchange Server, Zimbra,  PST, EML, MSG, vCal, vCard, EMLX, MBOX and etc.
+
