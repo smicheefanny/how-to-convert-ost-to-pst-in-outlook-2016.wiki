@@ -1,0 +1,3 @@
+Puede descargar sin problemas el mejor convertidor de archivos ost a pst desde el software KDETools. El convertidor está diseñado con un algoritmo avanzado y la mejor solución tecnológica que permite a todos los usuarios de MS Outlook recuperar archivos OST de MS Outlook dañados y también datos de conversión de OST a formato de archivo Outlook PST, Zimbra, Live Exchange Server, PDF, Office365, OLM, La herramienta gratuita vCard, Cal, Gmail, MSG, EML, EMLX, MSG, MBOX, etc. Pruebe esta versión de prueba gratuita de software de conversión de archivos ost a pst.
+cómo convertir OST a PST     
+http://www.osttopst-converter.com
