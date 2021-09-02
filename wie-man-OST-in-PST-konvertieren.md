@@ -1,0 +1,4 @@
+Mit der Microsoft ost zu pst Konverter Online-Software können Sie problemlos OST in PST Outlook exportieren und alle Anhänge wie E-Mails, Anhänge, gesendete Elemente, Entwürfe, Posteingänge, Elemente löschen, Kalender, Notizen, Aufgaben usw. speichern Der richtige Weg, um OST wiederherzustellen, zu scannen und die OST-Datei sofort in eine PST-Datei zu konvertieren. Es einfach zu handhabende Schlüsselfunktionen für die Übertragung von Daten aus dem selektiven OST- in das PST-Outlook-Format und auch zur Konvertierung von Dateien von OST in PST, Office 365, vCard, vCal, Gmail, Office 365, Live-Exchange-Server, Zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM usw..
+
+wie man OST in PST konvertieren    
+https://www.kdetools.com/ost/de/
