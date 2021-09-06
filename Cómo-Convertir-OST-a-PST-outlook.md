@@ -1,0 +1,3 @@
+- Solución maestra para recuperar archivos OST de Outlook dañados y transferir correos electrónicos de OST a archivos PST y también guardar propiedades de correos electrónicos como: Para, Cco, Cc, Asunto, etc. a través de la herramienta de migración OST a PST. La herramienta de conversión Opt Outlook OST a PST puede convertir fácilmente OST a formato PST y recuperar sus datos en Outlook sin ningún problema. Al utilizar esta herramienta de exportación OST, puede convertir un archivo ost único / múltiple a un archivo pst, Office 365, OLM, Gmail, Live Exchange Server, Zimbra, PST, EML, MSG, vCal, vCard, EMLX, MBOX, etc.
+Cómo Convertir OST a PST    
+https://www.vartikasoftware.com/blog/restore-exchange-ost-to-pst.html
