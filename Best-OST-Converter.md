@@ -1,0 +1,4 @@
+
+MS Outlook users can simply download OST to PST Converter software from KDETools which smoothly works to Conversion OST file to PST file and save all MS Outlook OST files many items like email, task, draft, notes, attachment, contact, and inbox, calendar (To, Cc, From, Date, Time, Subject, Object and Bcc). It is the great able solution of OST export tool to convert OST files into PST file, Office 365 files , Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, Live Exchange server, MBOX and etc...You can use the OST to PST File Converter tool from KDETools software which smoothly works to fix OSGT files errors and also transfer OST to PST file. Through OST export tool you can easily convert entire all MS Outlook OST files to PST file- , Office 365, Zimbra, MBOX, Live Exchange Server, OLM, Gmail, EML, EMLX, MSG, VCF, ICS & HTML File.
+OST converter software
+https://www.kdetools.com/ost/
