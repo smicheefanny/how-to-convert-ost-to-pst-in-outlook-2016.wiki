@@ -1,0 +1,3 @@
+Pour importer OST vers le compte Office 365 via le convertisseur Outlook OST vers Office365 à partir du logiciel vartika qui ajoute un fichier OST pour importer des fichiers de données d'OST vers le compte Office 365. C'est le moyen simple et efficace de télécharger OST sur un compte Office 365 et d'enregistrer des fichiers dans de nombreux formats de fichiers tels que : compte Office 365, fichier pst, EML, EMLX, MSG, HTML, MHTML, MBOX, VCF, CSV, ICS, Live, Exchange Server, Zimbra, Gmail, Yahoo, etc.
+
+[Importer OST vers Office 365](https://www.vartikasoftware.com/product/vs-ost-to-office365-converter.html)
