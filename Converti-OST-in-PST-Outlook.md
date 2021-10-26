@@ -1,0 +1,3 @@
+Converti file di dati da OST a PST Outlook senza installare MS Outlook scaricando il file ost di KDETools nello strumento online di conversione pst. Insieme al software di conversione file ost, puoi utilizzare tutte le versioni di Outlook e Windows (32 e 64 bit) supportate al 100% per la conversione dei file da OST a PST. È il modo molto semplice per convertire tutti gli allegati delle cassette postali di Exchange come e-mail, contatti, calendari, diari, elementi inviati, elementi eliminati e altri oggetti. Lo strumento di esportazione da OST a PST è stato utile per dividere file PST di grandi dimensioni in piccole parti dopo i file OST convertiti.
+
+http://www.osttopst-converter.com
