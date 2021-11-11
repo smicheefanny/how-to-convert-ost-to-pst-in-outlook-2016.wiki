@@ -26,3 +26,7 @@ There are no file size limitations while a user export OST to Gmail account as t
 Summary
 
 In this blog, we have mentioned two ways to export OST to a Gmail account. Know a reliable solution to export OST to Gmail account without deleting your mailbox items. 
+
+https://www.kdetools.com/ost/gmail/
+
+
