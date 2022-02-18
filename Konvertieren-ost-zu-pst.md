@@ -1,7 +1,5 @@
 Know-how zum einfachen Konvertieren von OST in das PST-Format
 
- 
-
 Viele MS Outlook-Benutzer haben eine Liste von Fragen im Kopf, wie sie OST einfach in das PST-Format konvertieren können. Wenn Sie Fragen im Kopf haben, lesen Sie den Blog weiter, da wir die Lösungen ausführlich besprochen haben, damit ein Benutzer eine professionelle Lösung findet. Wenn eine Person in MS Outlook im Offline-Modus arbeitet, werden die Postfachelemente im OST-Format (Offline Storage Table) gespeichert. Outlook speichert die Postfachelemente im PST-Format (Personal Storage Table), sobald die Internetverbindung verfügbar ist. Finden Sie heraus, mit welcher Methode ein Benutzer das OST-Format einfach in das PST-Format konvertieren kann.
 
 Eine Liste häufiger Gründe, warum ein Benutzer OST in das PST-Format konvertiert
